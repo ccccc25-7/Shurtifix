@@ -67,8 +67,8 @@ class Userbot(Client):
                 
                 # Try to join support chats
                 try:
-                    await self.one.join_chat("MeowClone")
-                    await self.one.join_chat("MeowCloner")
+                    await self.one.join_chat("vip_king1999")
+                    await self.one.join_chat("vip_king1999")
                     LOGGER(__name__).info("Assistant 1 joined support chats")
                 except Exception as e:
                     LOGGER(__name__).warning(f"Assistant 1 failed to join support chats: {e}")
@@ -118,8 +118,8 @@ class Userbot(Client):
                 await self.two.start()
                 
                 try:
-                    await self.two.join_chat("MeowClone")
-                    await self.two.join_chat("MeowCloner")
+                    await self.two.join_chat("vip_king1999")
+                    await self.two.join_chat("vip_king1999")
                 except:
                     pass
                     
@@ -146,8 +146,8 @@ class Userbot(Client):
                 await self.three.start()
                 
                 try:
-                    await self.three.join_chat("MeowClone")
-                    await self.three.join_chat("MeowCloner")
+                    await self.three.join_chat("vip_king1999")
+                    await self.three.join_chat("vip_king1999")
                 except:
                     pass
                     
@@ -173,8 +173,8 @@ class Userbot(Client):
                 await self.four.start()
                 
                 try:
-                    await self.four.join_chat("MeowClone")
-                    await self.four.join_chat("MeowCloner")
+                    await self.four.join_chat("vip_king1999")
+                    await self.four.join_chat("vip_king1999")
                 except:
                     pass
                     
@@ -200,8 +200,8 @@ class Userbot(Client):
                 await self.five.start()
                 
                 try:
-                    await self.five.join_chat("MeowClone")
-                    await self.five.join_chat("MeowCloner")
+                    await self.five.join_chat("vip_king1999")
+                    await self.five.join_chat("vip_king1999")
                 except:
                     pass
                     
