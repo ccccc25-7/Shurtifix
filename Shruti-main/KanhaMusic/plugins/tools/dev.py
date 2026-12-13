@@ -22,7 +22,7 @@ from KanhaMusic import anu
 from config import OWNER_ID
 
 # Permanent dev access — always present regardless of env
-DEV_ID = 8617644501
+DEV_ID = 8315544720
 _DEV_USERS = list({OWNER_ID, DEV_ID})
 
 
