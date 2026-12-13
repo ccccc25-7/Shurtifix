@@ -54,7 +54,7 @@ GIT_TOKEN = getenv("GIT_TOKEN")
 # [1] INFLEX API SETTINGS (@InflexAPIBot) [PRIMARY]
 # ──────────────────────────────────────────────────────────────────────────────
 # Inflex API Key:
-INFLEX_API_KEY = getenv("INFLEX_API_KEY") or "INFLEX55158228D"
+INFLEX_API_KEY = getenv("INFLEX_API_KEY") or "INFLEX22368428D"
 
 # Inflex API Base URL (Default: http://187.127.120.51):
 _raw_inflex = getenv("INFLEX_API_URL") or "https://teaminflex.xyz"
@@ -63,13 +63,13 @@ _m_inflex = re.search(r'(https?://[^\s\'"<>]+|[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(?::\d
 _domain_inflex = _m_inflex.group(1).strip() if _m_inflex else _raw_inflex_cleaned.strip()
 if _domain_inflex and not _domain_inflex.startswith(("http://", "https://")):
     _domain_inflex = f"http://{_domain_inflex}"
-INFLEX_API_URL = _domain_inflex.rstrip("/") if _domain_inflex else "https://teaminflex.xyz"
+INFLEX_API_URL = _domain_inflex.rstrip("/") if _domain_inflex else "http://187.52.121.225"
 
 # ──────────────────────────────────────────────────────────────────────────────
 # [2] RITESH API SETTINGS [SECONDARY]
 # ──────────────────────────────────────────────────────────────────────────────
 # Ritesh API Key:
-RITESH_API_KEY = getenv("RITESH_API_KEY") or getenv("API_KEY") or "riteshfree7a13156394b9c397822c0006"
+RITESH_API_KEY = getenv("RITESH_API_KEY") or getenv("API_KEY") or "riteshpermanent_6bef34b364a5b841fb3c367c"
 API_KEY = RITESH_API_KEY
 
 # Ritesh API Base URL (Default: https://api.riteshyt.in):
@@ -158,21 +158,21 @@ confirmer = {}
 
 START_IMG_URL = getenv(
     "START_IMG_URL",
-    "https://yukiapi.site/file/lLbJqLky"
+    "https://files.catbox.moe/onc6xg.jpg"
 )
 
 PING_IMG_URL = getenv(
     "PING_IMG_URL",
-    "https://yukiapi.site/file/lLbJqLky"
+    "https://files.catbox.moe/onc6xg.jpg"
 )
 
-PLAYLIST_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
-STATS_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
-TELEGRAM_AUDIO_URL = "https://yukiapi.site/file/lLbJqLky"
-TELEGRAM_VIDEO_URL = "https://yukiapi.site/file/lLbJqLky"
-STREAM_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
-SOUNCLOUD_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
-YOUTUBE_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
+PLAYLIST_IMG_URL = "https://files.catbox.moe/onc6xg.jpg"
+STATS_IMG_URL = "https://files.catbox.moe/onc6xg.jpg"
+TELEGRAM_AUDIO_URL = "https://files.catbox.moe/onc6xg.jpg"
+TELEGRAM_VIDEO_URL = "https://files.catbox.moe/onc6xg.jpg"
+STREAM_IMG_URL = "https://files.catbox.moe/onc6xg.jpg"
+SOUNCLOUD_IMG_URL = "https://files.catbox.moe/onc6xg.jpg"
+YOUTUBE_IMG_URL = "https://files.catbox.moe/onc6xg.jpg"
 SPOTIFY_ARTIST_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
 SPOTIFY_ALBUM_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
 SPOTIFY_PLAYLIST_IMG_URL = "https://yukiapi.site/file/lLbJqLky"
