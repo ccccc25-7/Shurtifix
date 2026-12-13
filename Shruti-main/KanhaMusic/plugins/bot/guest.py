@@ -83,7 +83,7 @@ async def clone_guest_handler(c, m):
     await c.answer_guest_query(
         m.guest_query_id,
         result=InlineQueryResultArticle(
-            title=font("Lord Kanha"),
+            title=font("Thaw Zin"),
             input_message_content=InputTextMessageContent(caption),
             reply_markup=keyboard,
         ),
